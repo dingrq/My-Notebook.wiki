@@ -1,0 +1,1 @@
+[Python学习用版本安装网站](http://www.helloworldbook2.com)
