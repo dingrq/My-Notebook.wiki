@@ -2,3 +2,4 @@
 
 * [Python安装](https://github.com/dingrq/My-Notebook/wiki/%E5%AE%89%E8%A3%85Python)
 
+* [从IDLE启动Python](https://github.com/dingrq/My-Notebook/wiki/%E4%BB%8EIDLE%E5%90%AF%E5%8A%A8Python)
