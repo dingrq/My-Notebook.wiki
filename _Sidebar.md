@@ -1,1 +1,1 @@
-[Python IDLE 编辑器快捷键](https://github.com/dingrq/My-Notebook/wiki/Python-IDLE-%E7%BC%96%E8%BE%91%E5%99%A8%E5%BF%AB%E6%8D%B7%E9%94%AE)
+[Python 快捷键](https://github.com/dingrq/My-Notebook/wiki/Python%20%E5%BF%AB%E6%8D%B7%E9%94%AE)
