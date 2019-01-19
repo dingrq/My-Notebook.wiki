@@ -1,6 +1,6 @@
-校名 | British International School | 特殊情况 | 周一 | 周二 | 周三 | 周四 | 周五 | 周六 | 周日
+校名 | British International School | Istanbul International Community School | 周一 | 周二 | 周三 | 周四 | 周五 | 周六 | 周日
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
-网址 | [http://www.bis.k12.tr/](http://www.bis.k12.tr/) | 钢琴课日可以不练习
+网址 | [http://www.bis.k12.tr/](http://www.bis.k12.tr/) | [http://www.iics.k12.tr/](http://www.iics.k12.tr/)
 成立时间 | 每天 | 其中15分钟单词  |  |  |  |  |  | | 无 | 
 学生规模 | 每天 |  |  |  |  |  |  |  | | 
 年级规模 | 每天 | 
